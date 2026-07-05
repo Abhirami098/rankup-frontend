@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <img src="profile.jpg" alt="" class="img">
+        <h1 class="name"> Abhirami Vinesh</h1>
+        <p class="job"> Web Developer</p>
+        <div class="desc">
+            <p> Passionate about building responsive website.Love to turn ideas into digital reality.</p>
+            <h2 class="title">Skills</h2>
+            <button class="bt">HTML</button> <button class="bt">JavaScript</button> <button class="bt">CSS</button>
+        </div>
+
+        <a href=https://www.instagram.com/abhi_r.xmii__?igsh=NmMzM3VzaGhrOWdt>
+            <img src="insta.jpg.png" alt="" class="image"></a>
+        <a href="https://github.com/Abhirami098">
+            <img src="github.jpg.png" alt="" class="image"></a>
+    </div>
+</body>
+
+</html>
+
+
+.container{
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#6587cc,#807fc3);
+  padding: 10px;}
+      
+<div class="container">
